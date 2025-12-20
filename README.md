@@ -1,3 +1,9 @@
+added the .jar file.
+download the jar file run it from cmd in win.
+in cmd> select location drive> cd folder_name> java -jar reminder_app.jar> application runs in cmd 🙂
+
+
+
 # ⏰ Smart Reminder Console App (Core Java)
 
 A fully functional reminder/alert system built **completely in Core Java** using  
